@@ -1,7 +1,8 @@
-name = "manga-fetch-studio-api"
+name = "manga-api"
 main = "index.js"
 compatibility_date = "2026-12-07"
 workers_dev = true
 
 [observability]
 enabled = true
+head_sampling_rate = 1
